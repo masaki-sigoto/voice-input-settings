@@ -1,0 +1,37 @@
+{
+  "session_id": "5B8E070E-6C01-4175-A6D4-A24F00C72073",
+  "parent_session_id": null,
+  "state": "stopped",
+  "state_version": 1,
+  "started_at": "2026-02-14T08:53:39Z",
+  "updated_at": "2026-02-14T08:53:53Z",
+  "resume_token": "E12762CD-9BA9-4612-9F9E-919EE35C2918",
+  "event_seq": 2,
+  "last_event_id": "event-000002",
+  "fork_count": 0,
+  "orchestration": {
+    "max_state_retries": 3,
+    "retry_backoff_seconds": 10
+  },
+  "cwd": "/Users/apple/Desktop/アプリ開発（プライベート）/音声入力用の設定",
+  "project_name": "音声入力用の設定",
+  "prompt_seq": 1,
+  "git": {
+    "branch": "(no git)",
+    "uncommitted_changes": 0,
+    "last_commit": "none"
+  },
+  "plans": {
+    "exists": false,
+    "last_modified": 0,
+    "wip_tasks": 0,
+    "todo_tasks": 0,
+    "pending_tasks": 0,
+    "completed_tasks": 0
+  },
+  "changes_this_session": [],
+  "intent": "literal",
+  "ended_at": "2026-02-14T08:53:53Z",
+  "duration_minutes": 540,
+  "memory_logged": true
+}
