@@ -1,37 +1,30 @@
 {
-  "session_id": "5B8E070E-6C01-4175-A6D4-A24F00C72073",
+  "session_id": "session-1771166145",
   "parent_session_id": null,
-  "state": "stopped",
+  "state": "initialized",
+  "started_at": "2026-02-15T14:35:45Z",
+  "updated_at": "2026-02-16T05:38:01Z",
+  "event_seq": 4,
+  "last_event_id": "event-000004",
   "state_version": 1,
-  "started_at": "2026-02-14T08:53:39Z",
-  "updated_at": "2026-02-14T08:53:53Z",
-  "resume_token": "E12762CD-9BA9-4612-9F9E-919EE35C2918",
-  "event_seq": 2,
-  "last_event_id": "event-000002",
-  "fork_count": 0,
+  "cwd": "/Users/apple/Desktop/アプリ開発（プライベート）/音声入力用の設定",
+  "project_name": "音声入力用の設定",
+  "resumed_at": "2026-02-16T05:38:01Z",
+  "git": {
+    "branch": "master",
+    "uncommitted_changes": 20,
+    "last_commit": "fac438b"
+  },
+  "plans": {
+    "exists": true,
+    "last_modified": 1771060450,
+    "wip_tasks": 2,
+    "todo_tasks": 7,
+    "pending_tasks": 5,
+    "completed_tasks": 2
+  },
   "orchestration": {
     "max_state_retries": 3,
     "retry_backoff_seconds": 10
-  },
-  "cwd": "/Users/apple/Desktop/アプリ開発（プライベート）/音声入力用の設定",
-  "project_name": "音声入力用の設定",
-  "prompt_seq": 1,
-  "git": {
-    "branch": "(no git)",
-    "uncommitted_changes": 0,
-    "last_commit": "none"
-  },
-  "plans": {
-    "exists": false,
-    "last_modified": 0,
-    "wip_tasks": 0,
-    "todo_tasks": 0,
-    "pending_tasks": 0,
-    "completed_tasks": 0
-  },
-  "changes_this_session": [],
-  "intent": "literal",
-  "ended_at": "2026-02-14T08:53:53Z",
-  "duration_minutes": 540,
-  "memory_logged": true
+  }
 }

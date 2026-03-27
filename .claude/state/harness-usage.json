@@ -1,14 +1,14 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-02-14T08:53:39.997Z",
+  "updatedAt": "2026-02-16T05:38:01.736Z",
   "skills": {},
   "commands": {},
   "agents": {},
   "hooks": {
     "session-init": {
-      "triggered": 2,
+      "triggered": 7,
       "blocked": 0,
-      "lastTriggered": "2026-02-14T08:53:39.996Z"
+      "lastTriggered": "2026-02-16T05:38:01.735Z"
     }
   }
 }

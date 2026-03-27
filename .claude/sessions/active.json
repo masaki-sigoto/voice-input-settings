@@ -1,14 +1,8 @@
 {
-  "9037BE58-99B6-45D4-B4F2-7DB367C31C3C": {
-    "short_id": "9037BE58-99B",
-    "last_seen": 1771059036,
-    "pid": "97019",
-    "status": "active"
-  },
-  "5B8E070E-6C01-4175-A6D4-A24F00C72073": {
-    "short_id": "5B8E070E-6C0",
-    "last_seen": 1771059220,
-    "pid": "508",
+  "session-1771166145": {
+    "short_id": "session-1771",
+    "last_seen": 1771220281,
+    "pid": "6907",
     "status": "active"
   }
 }

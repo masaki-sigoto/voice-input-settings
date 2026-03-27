@@ -1,4 +1,6 @@
-{"id":"event-000001","type":"session.start","ts":"2026-02-14T08:50:36Z","state":"initialized"}
-{"id":"event-000002","type":"session.stop","ts":"2026-02-14T08:51:57Z","state":"stopped"}
-{"id":"event-000001","type":"session.start","ts":"2026-02-14T08:53:39Z","state":"initialized"}
-{"id":"event-000002","type":"session.stop","ts":"2026-02-14T08:53:53Z","state":"stopped"}
+{"type":"session.start","ts":"2026-02-15T14:35:45Z","state":"initialized","data":{"cc_session_id":"f4529a30-fee4-44fe-a487-704c285dbe14"}}
+{"id":"event-000001","type":"session.resume","ts":"2026-02-15T14:35:45Z","state":"initialized"}
+{"id":"event-000002","type":"session.resume","ts":"2026-02-15T14:35:45Z","state":"initialized"}
+{"id":"event-000003","type":"session.resume","ts":"2026-02-16T05:37:54Z","state":"initialized"}
+{"id":"event-000003","type":"session.resume","ts":"2026-02-16T05:37:54Z","state":"initialized"}
+{"id":"event-000004","type":"session.resume","ts":"2026-02-16T05:38:01Z","state":"initialized"}
